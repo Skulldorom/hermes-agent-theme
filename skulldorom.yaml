@@ -1,0 +1,47 @@
+name: skulldorom
+description: "polished purple skull skin"
+
+colors:
+  banner_border: "#390080"
+  banner_title: "#7d2cce"
+  banner_accent: "#a538ff"
+  banner_dim: "#ffa21f"
+  banner_text: "#ae6bff"
+  ui_accent: "#751ecc"
+  ui_label: "#9933ff"
+  ui_ok: "#66bb6a"
+  ui_error: "#ef5350"
+  ui_warn: "#ffa726"
+  prompt: "#7e2ce2"
+  input_rule: "#8627d3"
+  response_border: "#5c08a1"
+  session_label: "#b96313"
+  session_border: "#4a148c"
+
+spinner:
+  waiting_faces:
+    - "🤖"
+  thinking_faces:
+    - "😒"
+    - "🤨"
+    - "🙃"
+    - "🙄"
+  thinking_verbs:
+    - "over thinking"
+    - "being better than you"
+    - "figuring out why you suck"
+  wings:
+    - ["[", "]"]
+
+branding:
+  agent_name: "Hermes Agent"
+  welcome: "What do you want?"
+  goodbye: "Good riddance"
+  response_label: " Hermes "
+  prompt_symbol: "💀"
+  help_header: "Commands"
+
+tool_prefix: "┊"
+tool_emojis:
+banner_logo: "[bold #8013ec]  ____  _          _ _                          _   \n / ___|| | ___   _| | |   __ _  __ _  ___ _ __ | |_ \n \\___ \\| |/ / | | | | |  / _` |/ _` |/ _ \\ '_ \\| __|\n  ___) |   <| |_| | | | | (_| | (_| |  __/ | | | |_ \n |____/|_|\\_\\\\__,_|_|_|  \\__,_|\\__, |\\___|_| |_|\\__|\n                               |___/[/]"
+banner_hero: "[#944dff]⣀⣤⣴⣶⣶⣿⣿⣿⣶⣶⣦⣤⣀\n⣠⣖⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣦⣄\n⡠⣪⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⣄\n⢀⢞⣼⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣧⡀\n⢀⡎⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⡀\n⡜⣹⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣧\n⢀⣇⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡀\n⢸⣥⣿⢻⠘⠋⠉⠁⠀⠀⠀⠙⢿⣿⣿⣿⣿⣿⠛⠁⠀⠀⠀⠀⠀⠙⢿⣿⣿⣿⡇\n⠘⡏⣻⣾⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⣿⣿⣿⡇⠀⠀⠀⠀⠀⠀⠀⠀⢸⣿⣿⣿⠇\n⢧⠇⡷⢠⠀⠀⠀⠀⠀⠀⠀⠠⣻⣿⠛⣿⣇⠀⠀⠀⠀⠀⠀⠀⠀⢸⣿⣿⣿\n⢘⡿⠙⣿⣇⣀⣀⣀⣀⣠⣜⣽⣿⠃⠀⠘⣿⣷⣦⣀⣀⡀⠀⣀⣠⣿⣿⣿⣃\n⠸⡀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠃⠀⠀⠀⠘⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡟\n⠱⡈⢛⠟⠿⣿⣿⣿⣿⣿⣿⠀⠀⣿⠀⠀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡟\n⢫⠳⣶⣲⢢⣻⣿⣿⣿⣿⣶⣾⣿⣷⣾⣿⣿⣿⣿⣿⠝⣿⣿⣿⡟\n⠣⣻⣿⡇⢳⢻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡏⢠⣿⣿⠟⠁\n⢸⠸⣿⣸⠻⠟⠟⡿⢿⠟⢿⠟⡿⢿⠿⠿⠟⢃⣾⣿⣿\n⢸⠀⣿⣿⡑⠂⠄⠄⡀⡀⢸⠀⣀⡀⠀⠄⢊⣽⣿⣿⣿\n⢸⠠⣿⣿⣿⣷⣦⣄⣄⣠⣸⣸⣠⣃⣤⣾⣿⣿⣿⣿⡇\n⠈⢮⡻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠁\n⠳⢝⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡵⠁\n⠙⠪⣟⡿⣿⣿⣿⣿⣿⣿⣿⡯⠟⠁\n⠈⠉⠉⠉⠉⠉⠉[/]"
